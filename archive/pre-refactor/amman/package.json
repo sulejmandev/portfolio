@@ -1,0 +1,8 @@
+{
+  "name": "amman-sulejman",
+  "type": "module",
+  "private": true,
+  "scripts": {"build":"node tools/build.mjs"},
+  "dependencies": {"gsap":"3.15.1","three":"0.187.0"},
+  "devDependencies": {"esbuild":"0.27.4","sharp":"0.34.5","osm-pbf-parser":"2.3.0"}
+}

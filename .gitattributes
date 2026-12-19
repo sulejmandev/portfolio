@@ -1,0 +1,21 @@
+# Keep application sources and embedded text stable across Windows and Unix.
+/src/** text eol=lf
+/scripts/** text eol=lf
+/tests/** text eol=lf
+/docs/** text eol=lf
+/.openai/hosting.json text eol=lf
+/*.json text eol=lf
+/README.md text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
+/assets/*.txt text eol=lf
+/assets/*.deflate binary
+/assets/*.woff2 binary
+/assets/*.pdf binary
+/Dockerfile text eol=lf
+/.dockerignore text eol=lf
+/infrastructure/** text eol=lf
+/*.yaml text eol=lf
+/*.ts text eol=lf
+# Keep archived files byte-for-byte, including previous standalone builds.
+/archive/** -text

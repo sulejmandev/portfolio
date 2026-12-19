@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090b">
+<meta name="description" content="Sulejman Alawashreh, software engineer in Jordan. Start in Irbid, visit the studio, fly to Amman, explore skills in a digital brain, then return to Irbid for eight projects and contact.">
+<title>Sulejman Alawashreh — Software Engineer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%2307090b'/%3E%3Cpath fill='%23ff763e' d='M8 7h25l-4 6H14l15 13-4 6H5l4-6h12L6 13z'/%3E%3C/svg%3E">
+<style>/*STYLES*/</style>
+</head>
+<body>
+<div id="frame">
+<div id="lens" tabindex="-1">
+<canvas id="world" aria-hidden="true"></canvas>
+<div class="filmic" aria-hidden="true"></div>
+<div class="safety" aria-hidden="true"></div>
+<div class="work-shade" aria-hidden="true"></div>
+<header>
+  <a href="#home" class="brand" data-place="0" aria-label="Sulejman Alawashreh, home">
+    <svg viewBox="0 0 68 36" fill="currentColor" aria-hidden="true"><path d="M12 3H37L33 10H13L11 13H27L31 19L23 33H0L4 26H20L22 22H6L2 16Z"/><path d="M41 3H50L57 33H48L47 27H37L33 33H24L41 3ZM41 20H46L44.5 12Z"/><path fill="#ff763d" d="M60 26H67V33H60Z"/></svg>
+  </a>
+  <div class="place"><span id="cityName">Irbid, Jordan</span><time id="time" aria-label="Time in Jordan"></time></div>
+  <nav aria-label="Main">
+    <button id="autoplay" hidden>▶ Play from here</button>
+    <button id="sound" aria-pressed="false" aria-label="Ambient sound"><span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-label">Sound off</span></button>
+    <button id="menu" aria-haspopup="dialog" aria-controls="directory">Menu <span class="hamburger" aria-hidden="true"></span></button>
+  </nav>
+</header>
+<main>
+  <section class="title" id="opening" aria-labelledby="title">
+    <div class="eyebrow"><span></span>Software Engineer</div>
+    <h1 id="title">Sulejman<br>Alawashreh<span class="period">.</span></h1>
+  </section>
+  <section class="title" id="profile" aria-labelledby="name" inert>
+    <div class="eyebrow"><span></span>About me</div>
+    <h2 id="name">Behind <br>the code<span class="period">.</span></h2>
+    <p>I’m Sulejman Alawashreh, a software engineer. My story starts here in Irbid, Jordan. I build web applications from the interface down to the database.</p>
+    <p>I design APIs and sign-in systems that let people use one account across several apps. Each app decides what they can access.</p>
+    <div class="details"><a href="mailto:hello@sulejman.dev">Get in touch <span>↗</span></a><a href="__CV__" download="Sulejman-CV.pdf">Download CV <span>↓</span></a></div>
+  </section>
+  <section id="experience-map" aria-labelledby="experience-title" inert>
+    <div class="title">
+      <div class="eyebrow"><span></span>Irbid to Amman</div>
+      <h2 id="experience-title">Experience<span class="period">.</span></h2>
+      <p>One stop in Irbid. Four in Amman.</p>
+    </div>
+    <div id="markers"></div>
+    <div id="amman-stops"><strong>Amman ↓</strong></div>
+  </section>
+  <section id="work" class="title" aria-labelledby="employer" inert>
+    <div class="eyebrow"><span></span><strong id="district"></strong><b id="count"></b></div>
+    <div aria-live="polite" aria-atomic="true">
+      <h2 id="employer"></h2>
+      <div class="job"><span id="position"></span><span id="demo">Sample</span></div>
+      <p id="summary"></p>
+    </div>
+    <div class="stops" aria-label="Experience stops">
+      <button id="all" aria-label="Experience map" data-place="1.76" title="Experience map"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17M15 5v17"/></svg></button>
+    </div>
+  </section>
+  <section id="brain-view" aria-labelledby="brain-title" inert>
+    <div class="title">
+      <div class="eyebrow"><span></span>Engineering</div>
+      <h2 id="brain-title">Skills<span class="period">.</span></h2>
+      <div id="areas" role="group" aria-label="Explore a skill"></div>
+    </div>
+    <div id="cortex" aria-hidden="true"></div>
+  </section>
+  <section id="expertise" class="title" aria-labelledby="discipline" inert>
+    <div class="eyebrow"><span></span><b id="level-name">Engineering</b><em id="level-no"></em></div>
+    <div aria-live="polite" aria-atomic="true">
+      <h2 id="discipline"></h2>
+      <h3 id="field"></h3>
+      <p id="ability"></p>
+      <div id="stack"></div>
+    </div>
+    <div id="level-list" role="group" aria-label="Choose a skill"><button id="all-skills" data-place="5.96" aria-label="All skills" title="All skills"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 8h8v8H8zM16 8l3-3M16 16l3 3M8 16l-3 3M8 8L5 5"/></svg></button></div>
+  </section>
+  <section id="street-info" aria-live="polite" inert>
+    <div class="eyebrow"><span></span><b id="street-tag"></b></div>
+    <h2 id="street-name"></h2>
+    <p id="street-copy"></p>
+  </section>
+  <button id="screen-action" hidden></button>
+  <button id="ticket" aria-label="Get a demo ticket" hidden></button>
+  <section id="contact-view" aria-label="Contact Sulejman" inert>
+    <div class="contact-copy">
+      <div class="eyebrow"><span></span>Contact · Irbid</div>
+      <h2 id="contact-title">Let’s build<br>something<br>together<span class="period">.</span></h2>
+      <div class="details">
+        <a href="https://github.com/sulejmandev" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a href="https://www.linkedin.com/in/sulejmandev/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+        <a href="__CV__" download="Sulejman-CV.pdf">CV <span>↓</span></a>
+      </div>
+    </div>
+    <form id="compose" aria-label="Draft an email" autocomplete="on">
+      <div class="mailbar">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        <strong>New message</strong>
+        <button type="button" id="preview-flight" title="Follow a sample message from this desk to the database"><svg viewBox="0 0 14 14" fill="currentColor" width="12" height="12" aria-hidden="true"><path d="M2 1v12l10-6z"/></svg>Preview delivery</button>
+      </div>
+      <div class="mailbody">
+        <div class="address"><span>To</span><a id="recipient" href="mailto:hello@sulejman.dev">hello@sulejman.dev</a></div>
+        <label class="address"><span>Subject</span><input name="subject" id="subject" maxlength="100" value="Let’s work together" required></label>
+        <div class="letter">
+          <p>Hey Sulejman,</p>
+          <div class="sentence">
+            <label>I’m <input id="sender" aria-label="Your name" autocomplete="name" name="name" placeholder="Your name" maxlength="70" dir="auto" required></label>
+            <label>and I’d like to <select id="topic" aria-label="Choose a topic" name="topic" required>
+              <option value="" disabled selected>choose a topic</option>
+              <option value="work together">work together</option>
+              <option value="offer you a role">offer you a role</option>
+              <option value="discuss a project">discuss a project</option>
+              <option value="say hello">say hello</option>
+            </select></label>
+          </div>
+          <textarea id="letter" name="message" rows="3" dir="auto" aria-label="Message" maxlength="1200" placeholder="Write your message here…" required></textarea>
+          <label class="reply">Reach me at <input id="reply" type="email" name="email" autocomplete="email" maxlength="160" placeholder="your@email.com" aria-label="Your email" required></label>
+        </div>
+      </div>
+      <div class="mail-actions">
+        <button type="button" id="copy-draft" title="Copy draft" aria-label="Copy draft"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg></button>
+        <span role="status" id="mail-note">Review and send in your email app.</span>
+        <button type="submit" id="open-draft">Open email app <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-linejoin="round" stroke-width="1.85" fill="none" aria-hidden="true"><path d="M2 10 22 2l-8 20-3-9zM11 13 22 2"/></svg></button>
+      </div>
+    </form>
+  </section>
+  <aside id="delivery" hidden aria-label="Message journey simulation">
+    <div class="route-copy">
+      <span class="demo-mark">Simulation · No data sent</span>
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="route-title"></h2>
+        <p id="route-caption"></p>
+      </div>
+    </div>
+    <div class="route-buttons">
+      <button id="step-prev" aria-label="Previous shot" title="Previous shot">←</button>
+      <button id="play-delivery">Play</button>
+      <button id="step-next" aria-label="Next shot" title="Next shot">→</button>
+      <button id="skip-delivery">Skip</button>
+    </div>
+  </aside>
+  <button id="back-to-draft" hidden>← Back to draft</button>
+</main>
+<div id="cut" aria-hidden="true"></div>
+<div id="landmark" aria-hidden="true"><span></span></div>
+<div id="overview" aria-hidden="true"><svg width="100%" height="100%"></svg><strong id="capital">Amman</strong><strong id="irbid">Irbid</strong></div>
+<div id="towns" aria-hidden="true"></div><div class="route-label" aria-hidden="true"><b id="origin">Irbid</b> <i></i> <b id="destination">Amman</b> <span id="air-height"></span></div>
+<div id="pin" aria-hidden="true"><i></i><b></b><span>Irbid · Studio</span></div>
+<div id="gauge" aria-hidden="true"><div class="ticks"></div><div class="alt"><span id="height">418</span> M</div></div>
+<footer>
+  <button id="travel" aria-label="Travel to About me"><span class="circle"><svg viewBox="0 0 24 26" width="20" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></span><span id="travelLabel">Scroll to explore</span></button>
+  <div class="location"><span class="cross" aria-hidden="true"></span><span id="coord">32.5297° N &nbsp; 35.8640° E</span></div>
+  <div class="index"><a href="#home" data-place="0" aria-label="Overview">01</a><span class="indexline"></span><a href="#about" data-place="1" aria-label="About me">02</a><span class="indexline"></span><a href="#experience" data-place="1.76" aria-label="Experience">03</a><span class="indexline"></span><a href="#skills" data-place="5.96" aria-label="Skills">04</a><span class="indexline"></span><a href="#projects" data-place="11.985" aria-label="Projects">05</a><span class="indexline"></span><a href="#contact" data-place="22.48" aria-label="Contact">06</a></div>
+</footer>
+<div class="source"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen / USGS</a></div>
+<dialog id="directory" aria-labelledby="menu-title">
+  <div class="menubar"><span id="menu-title">Navigation</span><button id="close" aria-label="Close menu">Close <span>×</span></button></div>
+  <a class="chapter" data-place="0" href="#home"><span>01</span>Overview<b>↗</b></a>
+  <a class="chapter" data-place="1" href="#about"><span>02</span>About me<b>↗</b></a>
+  <a class="chapter" data-place="1.76" href="#experience"><span>03</span>Experience<b>↗</b></a>
+  <a class="chapter" data-place="5.96" href="#skills"><span>04</span>Skills<b>↗</b></a>
+  <div class="projects-row">
+    <a class="chapter" data-place="11.985" href="#projects"><span>05</span>Projects<b>↗</b></a>
+    <button id="projects-toggle" type="button" aria-controls="project-list" aria-expanded="false">All 8</button>
+  </div>
+  <div id="project-list" role="group" aria-label="Go to a project" hidden></div>
+  <a class="chapter" data-place="22.48" href="#contact"><span>06</span>Contact<b>↗</b></a>
+  <div class="direct"><a href="mailto:hello@sulejman.dev">Email</a><a href="https://github.com/sulejmandev" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sulejmandev/" target="_blank" rel="noopener">LinkedIn</a><a href="__CV__" download="Sulejman-CV.pdf">CV ↓</a></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</div>
+</div>
+<script>/*BUNDLE*/</script>
+</body></html>

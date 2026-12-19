@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10151c">
+<title>The Life of a Developer — Sulejman</title>
+<meta name="description" content="A pixel art journey through Amman with Sulejman Alawashreh. Ride the train, explore the workshop and step into eight projects.">
+<link rel="icon" href="assets/sulejman.svg">
+<link rel="preload" href="assets/sky.webp" as="image" media="(min-aspect-ratio: 9/10)">
+<link rel="preload" href="assets/phone.webp" as="image" media="(max-aspect-ratio: 9/10)">
+<link rel="preload" href="assets/jersey-10.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pixel.css">
+<script defer src="assets/gsap.min.js"></script>
+<script defer src="assets/ScrollTrigger.min.js"></script>
+<script defer src="profile.js"></script>
+<script defer src="world.js"></script>
+<script defer src="story.js"></script>
+<script defer src="terminal.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pin" viewBox="0 0 16 18"><path fill-rule="evenodd" d="M5 1h6v1h2v2h1v6h-1v2h-2v2h-1v1H9v2H7v-2H6v-1H5v-2H3v-2H2V4h1V2h2zm1 4v4h4V5z"/></symbol>
+  <symbol id="speaker" viewBox="0 0 22 18"><path d="M1 6h4V5h1V4h2V2h2v14H8v-2H6v-1H5v-1H1z"/></symbol>
+  <symbol id="mute" viewBox="0 0 22 18"><use href="#speaker"/><path d="M13 6h2v2h2V6h2v2h-2v2h2v2h-2v-2h-2v2h-2v-2h2V8h-2z"/></symbol>
+  <symbol id="volume" viewBox="0 0 22 18"><use href="#speaker"/><path d="M12 5h2v2h1v4h-1v2h-2v-2h1V7h-1zm4-3h2v2h1v2h1v6h-1v2h-1v2h-2v-2h1v-2h1V6h-1V4h-1z"/></symbol>
+  <symbol id="cross" viewBox="0 0 16 16"><path d="M2 2h2v2H2zm2 2h2v2H4zm2 2h4v4H6zm4-2h2v2h-2zm2-2h2v2h-2zm0 10h2v2h-2zm-2-2h2v2h-2zm-6 0h2v2H4zm-2 2h2v2H2z"/></symbol>
+  <symbol id="down" viewBox="0 0 18 16"><path d="M1 1h4v2h3v2h2V3h3V1h4v2h-3v2h-2v2H6V5H4V3H1zm0 7h4v2h3v2h2v-2h3V8h4v2h-3v2h-2v2H6v-2H4v-2H1z"/></symbol>
+<symbol id="doc" viewBox="0 0 20 22"><path fill-rule="evenodd" d="M2 1h11v2h2v2h2v2h1v14H2zm3 3v14h10V9h-4V4zm2 7h6v2H7zm0 3h5v2H7z"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M1 3h22v18H1zm2 5v11h18V8z"/><path d="M5 10h3v1h2v2h1v1h-1v2H8v1H5v-2h2v-1h1v-1H7v-1H5zm7 5h6v2h-6z"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path d="M12 .75a11.4 11.4 0 0 0-3.6 22.22c.57.11.78-.25.78-.55v-2.13c-3.17.7-3.84-1.35-3.84-1.35-.52-1.31-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.25 3.33.96.1-.74.4-1.25.72-1.53-2.53-.28-5.2-1.26-5.2-5.63 0-1.24.45-2.26 1.18-3.05-.11-.29-.5-1.45.12-3.02 0 0 .96-.31 3.13 1.16a10.73 10.73 0 0 1 5.72 0c2.17-1.47 3.14-1.16 3.14-1.16.61 1.57.22 2.73.11 3.02.73.8 1.18 1.81 1.18 3.05 0 4.38-2.67 5.34-5.21 5.62.41.35.77 1.05.77 2.12v3.13c0 .3.21.66.78.55A11.4 11.4 0 0 0 12 .75Z"/></symbol>
+<symbol id="linkedin" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M1 1h18v18H1zm3 7v8h2.5V8zm1.25-4.25a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zM8.5 8v8H11v-4.2c0-2.34 2.8-2.39 2.8 0V16h2.45v-4.8c0-3.88-3.84-4.02-5.25-2V8z"/></symbol>
+<symbol id="grid" viewBox="0 0 16 16"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 20"><path fill-rule="evenodd" d="M1 2h22v16H1zM4 4l8 6 8-6zm-1 2v10h18V6l-9 7z"/></symbol>
+</svg>
+<audio id="music" src="assets/rooftops.mp3" preload="none" loop></audio>
+<div id="rail" aria-hidden="true"></div>
+<div id="stage">
+ <canvas id="world" aria-hidden="true"></canvas>
+ <div class="vignette"></div>
+ <header>
+   <button class="brand" data-go="home" aria-label="Sulejman, back to the rooftop"><img width="44" height="48" src="assets/sulejman.svg" alt="">Sulejman</button>
+   <nav aria-label="Portfolio">
+    <button class="wide" data-go="about">About</button>
+    <button class="wide" data-go="projects">Projects</button>
+    <button id="chapters" aria-haspopup="dialog"><svg><use href="#grid"/></svg>Chapters</button>
+    <button id="ask" class="ask" aria-label="Ask AI about Sulejman" aria-haspopup="dialog"><svg><use href="#terminal"/></svg><span>Ask AI</span></button>
+    <button id="audio" aria-label="Background music" aria-pressed="false" title="Sound on or off"><svg><use href="#mute"/></svg></button>
+   </nav>
+ </header>
+ <main>
+  <section class="hero" aria-label="Opening">
+   <h1><span>The Life of a</span> <strong>Developer</strong></h1>
+   <p class="byline">Software Engineer<i aria-hidden="true"></i></p>
+   <button class="primary" id="begin" data-go="about">Explore my world</button>
+  </section>
+  <section class="room scene" aria-label="About me" inert>
+   <div id="room-items"></div>
+   <div class="dialogue">
+    <canvas class="head" width="24" height="24" aria-hidden="true"></canvas>
+    <div aria-live="polite"><h2 id="about-title">Sulejman</h2><p id="about-text">I’m Sulejman Alawashreh, a software engineer in Amman. Pick an object in my room to hear a little more about me.</p></div>
+    <button class="minor" data-go="experience">Walk to the station</button>
+   </div>
+  </section>
+  <button class="minor" id="platform-walk" data-go="experience" inert>Board the train <svg><use href="#down"/></svg></button>
+  <section class="train scene" aria-label="Experience" inert>
+    <div class="station-info caption">
+      <div class="nameboard" aria-live="polite">
+        <div class="platform-name"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 2h14v2h2v14h-3v2h2v2h-4v-2H8v2H4v-2h2v-2H3V4h2zm2 2v1h10V4zm-1 3v5h12V7zm0 7v2h3v-2zm9 0v2h3v-2z"/></svg>Experience <span id="station-no"></span></div>
+        <h2 id="company"></h2><p class="role" id="role"></p>
+      </div>
+      <div class="actions"><button class="primary" id="station">View role</button><button class="minor" id="next-station">Next stop</button></div>
+      <small id="demo-note">Sample company and role</small>
+    </div>
+  </section>
+  <section class="lab scene" aria-label="Skills" inert>
+   <div class="center-title"><h2>Engineering Workshop</h2><p>Choose a device to see how I use it.</p></div>
+   <div id="machines"></div>
+   <button class="minor onward" data-go="projects">See the city</button>
+  </section>
+  <section class="map scene" aria-label="Project map" inert>
+    <div class="center-title"><h2>Project District</h2><p>Choose a building or scroll down to the street.</p></div>
+    <div id="pins"></div>
+    <button class="primary onward" data-go="street">Walk the street</button>
+  </section>
+  <section class="work scene" aria-label="Project street" inert>
+   <div class="caption">
+    <button class="minor map-back" data-go="projects"><svg><use href="#grid"/></svg>City map</button>
+    <div aria-live="polite"><h2 id="project-name"></h2><p id="kind"></p><p id="project-note"></p></div>
+    <div class="actions"><button class="primary" id="enter">Enter shop</button><button class="minor" id="swap">Next project</button></div>
+   </div>
+   <button id="door" aria-label="Enter shop"><span>!</span></button>
+  </section>
+  <section class="post scene" aria-label="Contact" inert>
+    <div class="letter">
+      <div class="kicker"><svg><use href="#mail"/></svg> Amman post office</div>
+      <h2>Write to me</h2>
+      <p>To <a href="mailto:hello@sulejman.dev">hello@sulejman.dev</a></p>
+      <form id="compose">
+        <label for="note">Your message</label>
+        <textarea id="note" placeholder="Hi Sulejman, I’d like to talk about…" maxlength="1200" required></textarea>
+        <div class="actions"><button class="primary">Open email app</button><button type="button" class="minor" id="copy">Copy email</button></div>
+        <small id="mail-status" role="status">Your email app opens with a draft for you to send.</small>
+      </form>
+    </div>
+    <button id="fly" class="minor onward" data-go="sunrise">Follow the paper plane</button>
+  </section>
+  <section class="ending scene" aria-label="Sunrise" inert>
+   <div class="caption">
+    <div class="kicker">Good morning, Amman.</div>
+    <h2>Let’s build<br><em>something<br>together.</em></h2>
+    <div class="actions"><a class="primary" href="mailto:hello@sulejman.dev">Get in touch</a><a class="minor" href="Sulejman-CV.pdf" download>Download CV</a></div>
+    <div class="socials">
+      <a href="https://github.com/sulejmandev" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg> GitHub</a>
+      <a href="https://www.linkedin.com/in/sulejmandev/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg> LinkedIn</a>
+    </div>
+   </div>
+   <button class="minor onward" data-go="home">Back to the rooftop</button>
+  </section>
+ </main>
+ <div class="location"><span><svg><use href="#pin"/></svg>Amman, Jordan</span>
+   <button id="scroll" data-go="about" aria-label="Scroll to explore">Scroll to explore <svg><use href="#down"/></svg></button>
+   <div class="lives" aria-hidden="true"><i></i><i></i><i></i></div>
+ </div>
+ <div class="shutter" hidden aria-hidden="true"></div>
+</div>
+<dialog id="atlas-menu" aria-labelledby="directory-title">
+ <button class="dismiss" aria-label="Close menu"><svg><use href="#cross"/></svg></button>
+ <h2 id="directory-title">Chapters</h2>
+ <div id="directory"></div>
+ <a class="minor" href="Sulejman-CV.pdf" download><svg><use href="#doc"/></svg>Download CV</a>
+</dialog>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button class="dismiss" aria-label="Close details"><svg><use href="#cross"/></svg></button>
+  <div id="detail-content">
+   <div id="detail-kind" class="kicker"></div>
+   <h2 id="detail-title"></h2>
+   <div id="detail-body"></div>
+  </div>
+</dialog>
+<noscript><a href="Sulejman-CV.pdf">Read Sulejman’s CV</a></noscript>
+<dialog id="assistant" aria-labelledby="dialog-title">
+  <div class="shell">
+    <div class="bar"><svg><use href="#terminal"/></svg><h2 id="dialog-title">sulejman.dev<span> / terminal</span></h2><button id="clear" title="Clear chat">Clear</button><button id="close" aria-label="Close terminal"><svg><use href="#cross"/></svg></button></div>
+    <div id="chat" role="log" aria-live="polite" aria-label="Conversation"></div>
+    <div id="prompts"></div>
+    <form id="send"><label for="query" dir="ltr">&gt;_</label>
+      <input id="query" name="query" dir="auto" inputmode="text" aria-label="Question about Sulejman" autocomplete="off" maxlength="300" placeholder="Ask about Sulejman…" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</dialog>
+</body></html>

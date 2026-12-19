@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="110" viewBox="-1 -2 111 120">
+ <defs>
+ <linearGradient id="apple" x2="1" y2="1"><stop stop-color="#efffbc"/><stop offset=".52" stop-color="#cfff82"/><stop offset="1" stop-color="#a3d845"/></linearGradient>
+ <path id="s" d="M0 0H62V31H31V50H0ZM31 50H62V100H0V69H31Z"/>
+ </defs>
+ <g transform="translate(5,16) rotate(-17) scale(.89)" stroke-width="1.35">
+ <use href="#s" x="21" y="21" fill="#344998" stroke="#899aea"/>
+ <use href="#s" x="17.5" y="17.5" fill="#344998" stroke="#899aea"/>
+ <use href="#s" x="14" y="14" fill="#344998" stroke="#899aea"/>
+ <use href="#s" x="10.5" y="10.5" fill="#344998" stroke="#899aea"/>
+ <use href="#s" x="7" y="7" fill="#344998" stroke="#899aea"/>
+ <use href="#s" x="3.5" y="3.5" fill="#344998" stroke="#899aea"/>
+ <use href="#s" fill="url(#apple)"/>
+ </g>
+</svg>
