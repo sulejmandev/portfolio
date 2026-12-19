@@ -1,0 +1,15 @@
+@import "./base.css";
+@import "./contact.css";
+
+html,
+body {
+  background: #07090b;
+}
+#frame {
+  height: 11600svh;
+}
+#lens {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+}

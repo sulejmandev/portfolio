@@ -1,0 +1,257 @@
+type Moment = {
+  id: string
+  at: number
+  title: string
+  tag: string
+  description: string
+  next: string
+  action?: { surface: string; destination: number; label: string }
+}
+
+// Use stable route IDs even when the text on a screen changes.
+export const moments: Moment[] = [
+  {
+    id: 'brain',
+    at: 0,
+    title: 'Skills',
+    tag: '',
+    description: 'Follow the lights into Irbid.',
+    next: 'Descend',
+  },
+  {
+    id: 'projects',
+    at: 1.21,
+    title: 'Projects',
+    tag: 'Irbid · Jordan',
+    description: 'Eight projects, one street. Follow the visitor to the theatre.',
+    next: 'Find the visitor',
+  },
+  {
+    id: 'the-visitor',
+    at: 1.59,
+    title: 'The invitation',
+    tag: 'Irbid · Street level',
+    description: 'One more ticket for tonight’s show.',
+    next: 'See the phone',
+  },
+  {
+    id: 'e-shobak',
+    at: 2,
+    title: 'e-shobak',
+    tag: 'Ticket preview · Demo',
+    description: 'Night Sessions · Tonight, 20:00',
+    next: 'Get ticket',
+  },
+  {
+    id: 'the-marquee',
+    at: 3.14,
+    title: 'e-shobak',
+    tag: 'Event discovery & ticketing',
+    description: 'One ticket, from the phone to the theatre.',
+    next: 'Enter theatre',
+  },
+  {
+    id: 'inside-the-show',
+    at: 4,
+    title: 'Night Sessions',
+    tag: 'e-shobak · Live in Irbid',
+    description: 'The doors open and the lights come up.',
+    next: 'Back to the street',
+  },
+  {
+    id: 'badna-mi',
+    at: 4.93,
+    title: 'Badna Mi',
+    tag: 'Water distribution · Jordan',
+    description: 'A water truck passes the theatre on its way to the next stop.',
+    next: 'Follow the truck',
+  },
+  {
+    id: 'the-exchange',
+    at: 5.99,
+    title: 'Badna Mi',
+    tag: 'Bottle exchange',
+    description: 'A full bottle goes out. An empty one comes back.',
+    next: 'Record delivery',
+  },
+  {
+    id: 'delivery-record',
+    at: 6.4,
+    title: 'Badna Mi',
+    tag: 'Delivery recorded · Demo',
+    description: '1 bottle delivered · 1 returned · 1 coupon',
+    next: 'Follow the athlete',
+  },
+  {
+    id: 'the-athlete',
+    at: 7.12,
+    title: 'KAHOUL',
+    tag: 'Calisthenics',
+    description: 'An athlete heads to the bars for tonight’s workout.',
+    next: 'Reach the gym',
+  },
+  {
+    id: 'kahoul',
+    at: 7.66,
+    title: 'KAHOUL',
+    tag: 'Calisthenics coaching',
+    description: 'A coach assigns a week of bodyweight training.',
+    next: 'See the plan',
+    action: { surface: 'workout', destination: 8.06, label: 'See the plan' },
+  },
+  {
+    id: 'training-plan',
+    at: 8.06,
+    title: 'KAHOUL',
+    tag: 'Week 02 · Training plan',
+    description: 'The athlete selects a day from the assigned program.',
+    next: 'Open day 02',
+    action: { surface: 'workout', destination: 8.54, label: 'Open day 02' },
+  },
+  {
+    id: 'training-day',
+    at: 8.54,
+    title: 'KAHOUL',
+    tag: 'Day 02 · Bar skills',
+    description: 'The first round combines pull-ups, muscle-ups and dips.',
+    next: 'Visit the plaza',
+  },
+  {
+    id: 'oauth',
+    at: 9.45,
+    title: 'OAUTH',
+    tag: 'Single sign-on · Demo',
+    description: 'One library account can open a second app.',
+    next: 'Open audio app',
+    action: { surface: 'account', destination: 9.95, label: 'Open audio app' },
+  },
+  {
+    id: 'audio-library',
+    at: 9.95,
+    title: 'OAUTH',
+    tag: 'Shared identity · Demo',
+    description: 'Same account, new session. Each app sets its own permissions.',
+    next: 'Visit the market',
+  },
+  {
+    id: 'marketplace',
+    at: 10.76,
+    title: 'Marketplace',
+    tag: 'Multi-vendor commerce',
+    description: 'Two sellers share one marketplace. Each manages a separate catalog.',
+    next: 'Browse pottery',
+    action: { surface: 'catalog', destination: 11.15, label: 'Browse pottery' },
+  },
+  {
+    id: 'pottery',
+    at: 11.15,
+    title: 'Marketplace',
+    tag: 'Pottery · Demo',
+    description: 'The potter lists ceramic mugs and handmade bowls.',
+    next: 'Switch seller',
+    action: { surface: 'catalog', destination: 11.43, label: 'Switch seller' },
+  },
+  {
+    id: 'textiles',
+    at: 11.43,
+    title: 'Marketplace',
+    tag: 'Textiles · Demo',
+    description: 'Change storefronts to browse the weaver’s own products.',
+    next: 'Visit PC Paleh',
+    action: { surface: 'catalog', destination: 11.15, label: 'Switch to pottery' },
+  },
+  {
+    id: 'pc-paleh',
+    at: 12.25,
+    title: 'PC Paleh',
+    tag: 'Computer parts marketplace',
+    description: 'A technician shows a buyer a graphics card from a PC.',
+    next: 'Inspect part',
+    action: { surface: 'part', destination: 12.84, label: 'Inspect part' },
+  },
+  {
+    id: 'the-listing',
+    at: 12.84,
+    title: 'PC Paleh',
+    tag: 'Component listing · Demo',
+    description: 'The seller lists a used 12 GB graphics card for 175 JD.',
+    next: 'Visit the lounge',
+  },
+  {
+    id: 'cash-station',
+    at: 13.88,
+    title: 'Cash Station',
+    tag: 'PlayStation lounge · Jordan',
+    description: 'The operator starts a console session from the register.',
+    next: 'Start station 02',
+    action: { surface: 'register', destination: 14.34, label: 'Start station 02' },
+  },
+  {
+    id: 'running-session',
+    at: 14.34,
+    title: 'Cash Station',
+    tag: 'Station 02 · Demo',
+    description: 'The console is live. The cashier can end the session and take payment.',
+    next: 'End & pay',
+    action: { surface: 'register', destination: 14.78, label: 'End & pay' },
+  },
+  {
+    id: 'receipt',
+    at: 14.78,
+    title: 'Cash Station',
+    tag: 'Receipt · Demo',
+    description: 'The console stops. The register records 2 JD for 30 minutes.',
+    next: 'Join the table',
+  },
+  {
+    id: 'bss',
+    at: 15.6,
+    title: 'BSS',
+    tag: 'Baloot · Four players',
+    description: 'Four friends sit down for a round of Baloot.',
+    next: 'Look over the table',
+  },
+  {
+    id: 'the-teams',
+    at: 16.05,
+    title: 'BSS',
+    tag: 'Two teams',
+    description: 'Partners sit opposite each other at the digital table.',
+    next: 'Play a trick',
+    action: { surface: 'table', destination: 16.62, label: 'Play a trick' },
+  },
+  {
+    id: 'the-trick',
+    at: 16.62,
+    title: 'BSS',
+    tag: 'Baloot · One trick',
+    description: 'Four cards make one trick. Each team combines its partners’ points.',
+    next: 'See the street',
+  },
+  {
+    id: 'the-street',
+    at: 17.55,
+    title: 'Irbid',
+    tag: 'Selected work',
+    description: 'Eight projects on one street.',
+    next: 'Back to the studio',
+  },
+]
+
+// The visitor walks along +X. Positive Z is the right pavement.
+// The menu, camera, and façade lighting share the same project IDs.
+const storefronts: Record<string, { x: number; right: boolean; enter: number; leave: number }> = {
+  'e-shobak': { x: 0, right: true, enter: 0.74, leave: 4.19 },
+  'badna-mi': { x: 36, right: false, enter: 4.15, leave: 6.45 },
+  kahoul: { x: 52, right: true, enter: 6.39, leave: 8.57 },
+  oauth: { x: 68, right: false, enter: 8.51, leave: 9.99 },
+  marketplace: { x: 84, right: true, enter: 9.93, leave: 11.46 },
+  'pc-paleh': { x: 100, right: false, enter: 11.4, leave: 12.88 },
+  'cash-station': { x: 116, right: true, enter: 12.8, leave: 14.82 },
+  bss: { x: 132, right: false, enter: 14.74, leave: 16.97 },
+}
+export const sites = moments
+  .filter((moment) => Object.hasOwn(storefronts, moment.id))
+  .map(({ id, at, title }) => ({ id, at, title, ...storefronts[id] }))
+export const actionAt = (position: number) =>
+  moments.find(({ at, action }) => action && Math.abs(at - position) < 0.065)?.action

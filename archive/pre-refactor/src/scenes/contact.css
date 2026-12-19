@@ -1,0 +1,174 @@
+#contact .postcard {
+  position: absolute;
+  inset: 86px auto 80px 8%;
+  margin-block: auto;
+  width: min(640px, max(420px, 44%), 59%);
+  height: min(660px, 68%, 100% - 166px);
+  padding: clamp(17px, 3.4svh, 40px) clamp(16px, 2.9vw, 46px) clamp(4px, 1.2svh, 16px);
+  container-type: size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto auto auto;
+  pointer-events: auto;
+  color-scheme: light;
+  color: #15273b;
+  text-shadow: none;
+  background:
+    repeating-linear-gradient(-55deg, #b15144 0 14px, transparent 14px 28px,
+      #35527c 28px 42px, transparent 42px 56px) top / 100% 7px no-repeat,
+    linear-gradient(106deg, #fff9e8 2%, #f8efd9 66%, #f1e4c9);
+  box-shadow: inset 0 0 0 1px #fff9dc80, 0 3px #cdba98, 0 5px #715244,
+    0 12px 0 #110f1d59, 0 22px 48px #07091688;
+}
+@media (orientation: landscape) and (max-height: 540px) {
+  #contact .postcard {
+    inset: 60px auto 60px 5%;
+    width: min(60%, 520px);
+    height: calc(100% - 120px);
+    padding-block: 14px 2px;
+  }
+}
+@media (orientation: portrait) {
+  #contact .postcard {
+    inset: auto 0 84px;
+    margin-inline: auto;
+    width: min(620px, 92%);
+    height: min(clamp(300px, 54%, 610px), 100% - 170px);
+    padding: clamp(16px, 2.9svh, 38px) clamp(16px, 5.4vw, 42px) clamp(4px, .9svh, 12px);
+  }
+}
+#contact .post-heading { position: relative; margin-bottom: 5cqh }
+#contact .post-office {
+  font: 500 clamp(11px, 3cqw, 15px)/1.2 Mono, monospace;
+  text-transform: uppercase;
+  color: #994335;
+  letter-spacing: .13em;
+  margin-bottom: 1cqh;
+}
+#contact .post-stamp {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(25cqw, 28cqh);
+  height: auto;
+  transform: rotate(6deg);
+  pointer-events: none;
+  filter: drop-shadow(1px 2px 0 #7f5d4d25);
+}
+#contact h2 {
+  font: 400 min(16cqw, 15cqh, 86px)/.92 Jersey, sans-serif;
+  margin: 0 0 1.2cqh;
+  letter-spacing: normal;
+  color: #142941;
+  text-shadow: none;
+}
+#contact .recipient {
+  font: 400 clamp(15px, 4.6cqw, 22px)/1.25 Pixel, sans-serif;
+  color: #66584b;
+}
+#contact .recipient span {
+  user-select: text;
+  -webkit-user-select: text;
+  font: 500 clamp(14px, 4.3cqw, 20px)/1.25 Mono, monospace;
+  color: #253e63;
+}
+#contact label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font: 600 clamp(13px, 3.8cqw, 17px)/1.3 Text, sans-serif;
+  margin-bottom: 1.1cqh;
+}
+#contact .post-count {
+  font: 500 clamp(11px, 3.4cqw, 14px)/1 Mono, monospace;
+  color: #655949;
+}
+#contact textarea {
+  --ruling: clamp(23px, 6.1cqh, 34px);
+  width: 100%;
+  min-height: 0;
+  height: 100%;
+  border: none;
+  border-radius: 0;
+  resize: none;
+  color: #1a3452;
+  padding: 0 2px;
+  font: 400 clamp(16px, 4cqw, 19px)/var(--ruling) Text, sans-serif;
+  background: repeating-linear-gradient(transparent 0 calc(var(--ruling) - 1px),
+    #43546a52 calc(var(--ruling) - 1px) var(--ruling)) local;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-color: #837355 transparent;
+  scrollbar-width: thin;
+  user-select: text;
+  -webkit-user-select: text;
+}
+#contact textarea::placeholder { color: #606465; opacity: 1 }
+#contact .actions {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: clamp(16px, 6cqw, 38px);
+  margin: 4.6cqh 0 3.2cqh;
+}
+#contact .primary {
+  min-width: 0;
+  min-height: clamp(34px, 10cqh, 54px);
+  padding: .29em .74em;
+  font-size: clamp(20px, 6.2cqw, 31px);
+  gap: .38em;
+}
+#contact .primary svg { width: .84em; height: .84em; fill: currentColor }
+#contact .minor {
+  text-shadow: none;
+  color: #243d5d;
+  font: 400 clamp(16px, 4.6cqw, 21px)/1 Pixel, sans-serif;
+  min-height: clamp(34px, 10cqh, 48px);
+  text-decoration: underline solid #243d5d77 1px;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+#contact .post-status {
+  font: 450 clamp(12px, 3.7cqw, 15px)/1.25 Text, sans-serif;
+  color: #594e40;
+}
+#contact .post-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px dashed #846f57a0;
+  margin-top: 3.8cqh;
+  padding-top: 1.1cqh;
+}
+#contact .post-links a {
+  font: 400 clamp(15px, 4.6cqw, 21px)/1.1 Pixel, sans-serif;
+  gap: .3em;
+  color: #253e63;
+  min-height: clamp(32px, 9cqh, 48px);
+  white-space: nowrap;
+}
+#contact .post-links span { font: 500 .88em/1 Text, sans-serif }
+#contact :is(.minor, a):hover { color: #953d2f; text-decoration: underline; text-underline-offset: 4px }
+#contact :is(button, a, textarea):focus-visible { outline: 2px solid #914530; outline-offset: 5px }
+@container (max-width: 330px) {
+  #contact .primary svg, #contact .post-links span { display: none }
+  #contact .actions { gap: 5cqw }
+  #contact .primary { padding-inline: .56em }
+}
+@container (max-height: 320px) {
+  #contact .post-office { display: none }
+  #contact .post-heading { margin-bottom: 3cqh }
+  #contact .post-status { font-size: 12px }
+  #contact .post-links { margin-top: 2.3cqh; padding: 0 }
+  #contact .primary { font-size: 21px }
+}
+@container (max-height: 255px) {
+  #contact .post-heading { display: flex; align-items: center; justify-content: space-between }
+  #contact .post-stamp, #contact .post-count { display: none }
+  #contact h2 { font-size: min(9.7cqw, 33px); margin: 0 }
+  #contact .recipient, #contact .recipient span { font-size: 13px }
+  #contact .post-links a, #contact .minor { font-size: 15px; min-height: 29px }
+  #contact .primary { font-size: 19px; min-height: 28px }
+  #contact .actions { margin-block: 11px }
+}

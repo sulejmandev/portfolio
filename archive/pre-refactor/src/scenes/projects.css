@@ -1,0 +1,105 @@
+.district-title {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  color: #f3f0e6;
+  text-align: center;
+  text-shadow: 0 3px #030b19, 0 3px 10px #030b19;
+  pointer-events: none;
+}
+.district-title h2 {
+  margin: 0;
+  font: 400 clamp(42px, min(10vw, 8.2vh), 92px)/.92 Jersey, sans-serif;
+}
+.district-title p {
+  margin: 7px 0 0;
+  color: #cfff82;
+  font: 400 clamp(14px, min(3.9vw, 2.4vh), 23px)/1.12 Pixel, sans-serif;
+}
+.district-aside {
+  width: 28%;
+  transform: translateY(-50%);
+  text-wrap: balance;
+  z-index: 1;
+}
+.district-map {
+  position: absolute;
+  pointer-events: none;
+}
+.district-map button {
+  position: absolute;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: translate(-50%, -100%);
+  white-space: nowrap;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0 10px;
+  border: none;
+  background: transparent;
+  color: #f3f0e6;
+  font: 400 clamp(20px, 1.85vw, 28px)/1 Jersey, monospace;
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* Extend the target over the shop sign while the label floats above it. */
+.district-map button::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  height: clamp(22px, 7vh, 84px);
+}
+.district-map button span {
+  position: relative;
+  padding: .12em .47em .18em;
+  background: #091629;
+  border: 2px solid #cfff82;
+  box-shadow: 0 0 0 2px #081325, 0 4px 0 2px #081325, 0 5px 14px 4px #02061688;
+  transition: transform 140ms steps(3), background-color 140ms;
+}
+.district-map button span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  margin-left: -7px;
+  width: 14px;
+  height: 10px;
+  background: #cfff82;
+  clip-path: polygon(0 0, 100% 0, 100% 40%, 77% 40%, 77% 70%, 62% 70%, 62% 100%, 38% 100%, 38% 70%, 23% 70%, 23% 40%, 0 40%);
+}
+.district-map button:is(:hover, :focus-visible, :active) { z-index: 1; }
+.district-map button:is(:hover, :focus-visible, :active) span {
+  color: #081325;
+  background: #cfff82;
+  transform: translateY(-4px);
+}
+.district-room {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-size: 201% 201%;
+  background-repeat: no-repeat;
+  margin-bottom: 1rem;
+  image-rendering: pixelated;
+}
+.district-theater {
+  background-image: url(/assets/box-office.webp);
+  background-size: 130% auto;
+  background-position: right center;
+}
+@media (max-width: 540px), (max-height: 560px) {
+  .district-map button { font-size: clamp(17px, 4.9vw, 21px); }
+  .district-map button span { padding-inline: .33em; border-width: 1px; }
+  .district-map button::before { height: min(8vw, 6vh); }
+}
+@media (max-height: 499px) {
+  .district-title h2 { font-size: 35px; }
+  .district-title p { display: none; }
+  .district-map button { min-height: 30px; font-size: 16px; padding-bottom: 8px; }
+  .district-map button span::after { height: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .district-map button span { transition: none; }
+}
